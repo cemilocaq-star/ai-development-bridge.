@@ -5,19 +5,20 @@
 - **Mode:** [/lean | /balanced | /deep | /critical]
 - **Status:** DRAFT
 - **Project repository:** [owner/repo]
-- **Project branch:** [branch]
+- **Project branch:** [feature branch]
 - **Target commit / PR:** [SHA or URL]
 - **Created:** [YYYY-MM-DD]
 
 ## Goal
-[Required outcome]
+[Required outcome, stated so it can be verified.]
 
 ## Context
-[Relevant architecture, files, constraints, decisions, and accessible links.]
+[Architecture, relevant files, current behavior, links, and prior decisions.]
 
 ## Scope
 ### In scope
 - [Item]
+
 ### Out of scope
 - [Item]
 
@@ -26,24 +27,29 @@
 2. [Requirement]
 
 ## Acceptance criteria
-- [ ] Every requirement has an observable completion condition.
-- [ ] Relevant tests are run and their exact results recorded.
-- [ ] No unrelated changes.
-- [ ] Documentation updated where needed.
-- [ ] Risks and unverified items disclosed.
+- [ ] Each requirement has an observable completion condition.
+- [ ] Existing behavior is preserved unless a change is explicitly requested.
+- [ ] Relevant tests/checks are run and exact results recorded.
+- [ ] No unrelated modifications.
+- [ ] Documentation is updated where needed.
+- [ ] Risks, assumptions, and unverified behavior are disclosed.
+- [ ] Claude reviews the actual diff, not only a summary.
+- [ ] Human owner decides whether to merge or deploy.
 
 ## Constraints
 - Budget: 0 AZN; do not assume paid APIs or services.
-- Preserve existing behavior unless change is requested.
-- Never commit secrets.
-- Do not modify the project's protected/default branch directly.
-- Ask rather than invent missing requirements.
+- Work on a dedicated feature branch; do not modify the protected/default branch directly.
+- Never commit secrets or private credentials.
+- Inspect the existing implementation before proposing or making changes.
+- Do not invent missing requirements, test results, repository access, or tool capabilities.
+- Ask the human owner when a product decision or permission is required.
 
 ## Required handoffs
-- Claude: analysis, risks, plan, Codex-ready brief.
-- Codex: changed files, implementation summary, exact commands and test evidence.
-- Claude: independent review with severity-ranked findings.
-- Final: acceptance decision and remaining blockers.
+- **Claude:** goal clarification, architecture, risks, implementation brief.
+- **ChatGPT:** repository inspection, implementation, debugging, tests, changed-file list, commit/PR reference, evidence.
+- **Claude:** independent diff review with severity-ranked findings.
+- **ChatGPT:** response to findings and fixes, if needed.
+- **Human owner:** acceptance and explicit merge/deploy decision.
 
 ## Open questions
 - [ ] [Question or None]
