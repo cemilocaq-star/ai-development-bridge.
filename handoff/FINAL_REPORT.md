@@ -7,7 +7,7 @@
 - **Final commit / PR:** [SHA or URL]
 
 ## Outcome
-[What was delivered?]
+[What was delivered, in concrete terms.]
 
 ## Acceptance summary
 | Criterion | Final verdict | Evidence |
@@ -15,12 +15,14 @@
 | [criterion] | [PASS/FAIL/BLOCKED/NOT RUN] | [link or command output] |
 
 ## Agent contributions
-- **Claude analysis:** [link / summary]
-- **Codex implementation:** [link / summary]
-- **Claude review:** [link / decision]
+- **Claude architecture analysis:** [link / summary]
+- **ChatGPT implementation:** [link / summary]
+- **Claude independent review:** [link / decision]
+- **ChatGPT response to review:** [link / summary]
+- **Human acceptance:** [decision / date]
 
-## Tests
-[Exact commands and outcomes; link evidence/TEST_RESULTS.md.]
+## Tests and verification
+[Exact commands, environment, and outcomes. Link evidence/TEST_RESULTS.md.]
 
 ## Remaining blockers and risks
 [List or None known.]
